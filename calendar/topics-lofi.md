@@ -82,8 +82,8 @@
 # (the engine renders its own on-brand imagery; no YouTube footage is reposted).
 # Edit MOOD_RULES in the script or override entries by hand if needed.
 #
-  - title: Cosmic Focus | Afrofuturist Deep Space Coding Radio #Shorts
-    url: https://www.youtube.com/watch?v=D5JDTPZeDRQ
+  - title: Christmas Afro-Lofi Coding Beats | Paper Worlds Studio #Shorts
+    url: https://www.youtube.com/watch?v=7X-slL4te4k
     mood: night
     note: drive viewers to the full session; link in bio.
 
