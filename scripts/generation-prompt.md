@@ -140,6 +140,7 @@ Common fields on EVERY post:
   },
   "trial_reel": false,                          // OPTIONAL, reels only — show to non-followers first
   "collaborators": [],                          // OPTIONAL list of IG handles for collab posts
+  "radio_cta": true,                            // OPTIONAL — publisher appends the soft @Layer8CultureRadio footer automatically (skips stories); set false to opt out
   "visual": { ...see per-format spec... }
 }
 
@@ -382,6 +383,13 @@ RULES:
   stories → reply/vote).
 - Write keyword-rich first lines (Instagram is searchable now): name the actual
   topic/tool plainly so the post surfaces in search.
+- Cross-channel soundtrack bridge: do not hand-write the Layer8Culture Radio footer into
+  captions. At publish time, the engine automatically appends the soft soundtrack footer
+  ("Coding soundtrack I built this with → @Layer8CultureRadio" on Instagram/TikTok, or
+  the YouTube channel URL on YouTube) to main `layer8culture` singles, carousels, and
+  reels (skipping stories, skipping captions that already mention `Layer8CultureRadio`,
+  and respecting platform length limits). Set `"radio_cta": false` to opt out on a
+  specific post. Keep dedicated `lofi` posts in their own separate pipeline.
 
 ## CONTENT RULES
 - Anchor at least 1 post in the AI news you researched, and pull at least 1 post

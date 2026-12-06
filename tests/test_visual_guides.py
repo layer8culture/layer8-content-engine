@@ -5,7 +5,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 from scripts.build_visual_guides import BASELINE, Document, GUIDES, baseline, build
-from scripts.build_weekly_guide import write_guide
+from scripts.build_weekly_guide import RADIO_YOUTUBE_URL, render_guide, write_guide
 
 
 class VisualGuidesTests(unittest.TestCase):
@@ -68,6 +68,36 @@ class VisualGuidesTests(unittest.TestCase):
             with patch("scripts.build_weekly_guide.render_guide", return_value="Updated"):
                 write_guide(target, {}, {})
             self.assertEqual(target.read_text(encoding="utf-8"), "Updated")
+
+    def test_weekly_guide_renders_radio_soundtrack_footer_link(self):
+        campaign = {
+            "slug": "mcp-explained-without-the-hype",
+            "title": "MCP Explained Without the Hype",
+            "category": "AI Fluency Education",
+            "keyword": "MCP",
+            "hook": "MCP is how AI stops guessing and starts using tools.",
+            "guide_promise": "A plain-English guide to MCP.",
+            "angle": "Explain MCP practically.",
+            "slides": [
+                ["COVER", "Sub"],
+                ["STEP ONE", "Detail"],
+                ["COMMENT MCP", "Get the guide"],
+            ],
+        }
+        rendered = render_guide(campaign, {"recommendations": [], "sources": []})
+        parsed = Document(rendered)
+
+        self.assertIn("Coding soundtrack I built this with →", rendered)
+        radio_links = [
+            node for node in parsed.find("a")
+            if node.attrs.get("href") == RADIO_YOUTUBE_URL
+        ]
+        self.assertEqual(len(radio_links), 1)
+        link = radio_links[0]
+        self.assertEqual(parsed.text(link), "@Layer8CultureRadio")
+        self.assertEqual(link.attrs.get("target"), "_blank")
+        self.assertIn("noopener", link.attrs.get("rel", ""))
+        self.assertIn("noreferrer", link.attrs.get("rel", ""))
 
 
 if __name__ == "__main__":

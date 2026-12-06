@@ -11,6 +11,7 @@ sys.path.insert(0, str(SCRIPTS))
 
 os.environ.setdefault("POSTIZ_URL", "https://postiz.example.test")
 os.environ.setdefault("POSTIZ_API_KEY", "test-key")
+import build_pr_preview  # noqa: E402
 import changed_queue_files  # noqa: E402
 import postiz_dedupe  # noqa: E402
 import post_to_postiz  # noqa: E402
@@ -247,7 +248,10 @@ class PostToPostizTests(unittest.TestCase):
 
         def fake_find(integration_id, caption, schedule_time):
             self.assertEqual(integration_id, post_to_postiz.INTEGRATIONS[("layer8culture", "instagram")])
-            self.assertEqual(caption, "Caption\n\n#Layer8Culture")
+            self.assertEqual(
+                caption,
+                f"Caption\n\n{publish_helpers.RADIO_CTA_SOCIAL}\n\n#Layer8Culture",
+            )
             self.assertEqual(schedule_time, "2026-06-29T10:00:00-04:00")
             return {"id": "postiz-existing"}
 
@@ -408,6 +412,221 @@ class PostToPostizTests(unittest.TestCase):
             [[post["id"] for post in group] for group in groups],
             [["ig-keep", "ig-delete"], ["yt-keep", "yt-delete"]],
         )
+
+
+class BuildCaptionRadioBridgeTests(unittest.TestCase):
+    def test_appends_social_radio_footer_to_layer8culture_feed_formats(self):
+        for platform, fmt in (
+            ("instagram", "single"),
+            ("instagram", "carousel"),
+            ("instagram", "reel"),
+            ("tiktok", "reel"),
+        ):
+            with self.subTest(platform=platform, fmt=fmt):
+                caption, first_comment = publish_helpers.build_caption(
+                    {
+                        "account": "layer8culture",
+                        "platform": platform,
+                        "format": fmt,
+                        "text": "Builders ship systems.\n\nFollow @layer8culture.",
+                        "hashtags": ["#Layer8Culture", "#AIBuilders"],
+                        "hashtags_in_first_comment": True,
+                    }
+                )
+                self.assertEqual(
+                    caption,
+                    "Builders ship systems.\n\nFollow @layer8culture.\n\n"
+                    "Coding soundtrack I built this with → @Layer8CultureRadio",
+                )
+                self.assertEqual(first_comment, "#Layer8Culture #AIBuilders")
+
+    def test_places_radio_footer_before_inline_hashtags(self):
+        caption, first_comment = publish_helpers.build_caption(
+            {
+                "account": "layer8culture",
+                "platform": "instagram",
+                "format": "carousel",
+                "text": "Hook line.\n\nSave this.",
+                "hashtags": ["#Layer8Culture", "#AIFluency"],
+            }
+        )
+
+        self.assertEqual(
+            caption,
+            "Hook line.\n\nSave this.\n\n"
+            "Coding soundtrack I built this with → @Layer8CultureRadio\n\n"
+            "#Layer8Culture #AIFluency",
+        )
+        self.assertIsNone(first_comment)
+
+    def test_appends_youtube_url_footer_for_layer8culture_youtube_posts(self):
+        caption, first_comment = publish_helpers.build_caption(
+            {
+                "account": "layer8culture",
+                "platform": "youtube",
+                "format": "reel",
+                "text": "Build with AI.\n\nFollow Layer8Culture.",
+                "hashtags": ["#Shorts", "#Layer8Culture"],
+                "hashtags_in_first_comment": True,
+            }
+        )
+
+        self.assertEqual(
+            caption,
+            "Build with AI.\n\nFollow Layer8Culture.\n\n"
+            "Coding soundtrack I built this with → https://www.youtube.com/@Layer8CultureRadio",
+        )
+        self.assertEqual(first_comment, "#Shorts #Layer8Culture")
+
+    def test_does_not_duplicate_when_radio_is_already_mentioned(self):
+        for existing_text in (
+            "Late-night coding session powered by @Layer8CultureRadio.",
+            "Stream live on Layer8CultureRadio right now.",
+            "Soundtrack: https://www.youtube.com/@layer8cultureradio",
+        ):
+            with self.subTest(existing_text=existing_text):
+                caption, _ = publish_helpers.build_caption(
+                    {
+                        "account": "layer8culture",
+                        "platform": "instagram",
+                        "format": "reel",
+                        "text": existing_text,
+                    }
+                )
+                self.assertEqual(caption, existing_text)
+
+        first_pass, _ = publish_helpers.build_caption(
+            {
+                "account": "layer8culture",
+                "platform": "tiktok",
+                "format": "reel",
+                "text": "Ship one real thing tonight.",
+            }
+        )
+        second_pass, _ = publish_helpers.build_caption(
+            {
+                "account": "layer8culture",
+                "platform": "tiktok",
+                "format": "reel",
+                "text": first_pass,
+            }
+        )
+        self.assertEqual(second_pass, first_pass)
+
+    def test_skips_lofi_deallab_story_and_explicit_opt_out(self):
+        cases = [
+            {"account": "lofi", "platform": "instagram", "format": "single"},
+            {"account": "lofi", "platform": "youtube", "format": "reel"},
+            {"account": "deallab", "platform": "instagram", "format": "carousel"},
+            {"account": "layer8culture", "platform": "instagram", "format": "story"},
+            {
+                "account": "layer8culture",
+                "platform": "instagram",
+                "format": "reel",
+                "radio_cta": False,
+            },
+            {"platform": "instagram", "format": "single"},
+        ]
+        for post in cases:
+            with self.subTest(post=post):
+                caption, _ = publish_helpers.build_caption({**post, "text": "Keep exact copy."})
+                self.assertEqual(caption, "Keep exact copy.")
+                self.assertNotIn("Layer8CultureRadio", caption)
+
+    def test_respects_platform_caption_character_limits(self):
+        cta_suffix_len = len(f"\n\n{publish_helpers.RADIO_CTA_SOCIAL}")
+        at_limit_text = "A" * (2200 - cta_suffix_len)
+        over_limit_text = "A" * (2200 - cta_suffix_len + 1)
+
+        caption_fit, _ = publish_helpers.build_caption(
+            {
+                "account": "layer8culture",
+                "platform": "instagram",
+                "format": "carousel",
+                "text": at_limit_text,
+                "hashtags": ["#Layer8Culture"],
+                "hashtags_in_first_comment": True,
+            }
+        )
+        self.assertEqual(len(caption_fit), 2200)
+        self.assertIn(publish_helpers.RADIO_CTA_SOCIAL, caption_fit)
+
+        caption_skip, _ = publish_helpers.build_caption(
+            {
+                "account": "layer8culture",
+                "platform": "instagram",
+                "format": "carousel",
+                "text": over_limit_text,
+                "hashtags": ["#Layer8Culture"],
+                "hashtags_in_first_comment": True,
+            }
+        )
+        self.assertEqual(caption_skip, over_limit_text)
+        self.assertNotIn("Layer8CultureRadio", caption_skip)
+
+        inline_tags = ["#Layer8Culture", "#AIBuilders"]
+        inline_len = len("\n\n" + " ".join(inline_tags))
+        inline_over_text = "B" * (2200 - inline_len - cta_suffix_len + 1)
+        caption_inline_skip, _ = publish_helpers.build_caption(
+            {
+                "account": "layer8culture",
+                "platform": "instagram",
+                "format": "single",
+                "text": inline_over_text,
+                "hashtags": inline_tags,
+            }
+        )
+        self.assertEqual(caption_inline_skip, f"{inline_over_text}\n\n{' '.join(inline_tags)}")
+        self.assertLessEqual(len(caption_inline_skip), 2200)
+        self.assertNotIn("Layer8CultureRadio", caption_inline_skip)
+
+        yt_over_text = "C" * (5000 - len(f"\n\n{publish_helpers.RADIO_CTA_YOUTUBE}") + 1)
+        yt_skip, _ = publish_helpers.build_caption(
+            {
+                "account": "layer8culture",
+                "platform": "youtube",
+                "format": "reel",
+                "text": yt_over_text,
+            }
+        )
+        self.assertEqual(yt_skip, yt_over_text)
+
+    def test_pr_preview_renders_radio_footer_for_layer8culture_only(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            assets_dir = Path(tmp)
+            l8_md = build_pr_preview.render_post(
+                {
+                    "id": "20260901-layer8culture-instagram-1",
+                    "account": "layer8culture",
+                    "category": "Build in Public",
+                    "platform": "instagram",
+                    "format": "reel",
+                    "schedule_time": "2026-09-01T10:00:00-04:00",
+                    "text": "Hook line.",
+                },
+                1,
+                "layer8culture/layer8-content-engine",
+                "abc123",
+                assets_dir,
+            )
+            self.assertIn(publish_helpers.RADIO_CTA_SOCIAL, l8_md)
+
+            lofi_md = build_pr_preview.render_post(
+                {
+                    "id": "20260901-lofi-instagram-1",
+                    "account": "lofi",
+                    "category": "loop-reel",
+                    "platform": "instagram",
+                    "format": "reel",
+                    "schedule_time": "2026-09-01T10:00:00-04:00",
+                    "text": "Late-night coding session.",
+                },
+                1,
+                "layer8culture/layer8-content-engine",
+                "abc123",
+                assets_dir,
+            )
+            self.assertNotIn(publish_helpers.RADIO_CTA_SOCIAL, lofi_md)
 
 
 if __name__ == "__main__":

@@ -15,6 +15,7 @@ RESEARCH_PATH = Path("analytics/weekly-guide-research.json")
 SITE_ROOT = Path("site")
 QUEUE_ROOT = Path("queue")
 BASE_URL = "https://www.layer8culture.io"
+RADIO_YOUTUBE_URL = "https://www.youtube.com/@Layer8CultureRadio"
 
 
 def load_json(path: Path) -> dict:
@@ -295,6 +296,7 @@ def render_guide(campaign: dict, research: dict) -> str:
       <div class="eyebrow">Layer8Culture</div>
       <h2>Technology has seven layers. We're the eighth.</h2>
       <p>Follow Layer8Culture for practical AI fluency, creator systems, and build-in-public experiments.</p>
+      <p class="radio-bridge">Coding soundtrack I built this with → <a href="{RADIO_YOUTUBE_URL}" target="_blank" rel="noopener noreferrer">@Layer8CultureRadio</a></p>
     </section>
   </main>
   <footer class="footer">
