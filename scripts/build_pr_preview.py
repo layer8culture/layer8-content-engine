@@ -27,6 +27,11 @@ import json
 import pathlib
 import re
 
+try:
+    from scripts.publish_helpers import apply_radio_footer_cta
+except ImportError:
+    from publish_helpers import apply_radio_footer_cta
+
 # Per-format display metadata. Keys match a post's "format" field.
 FORMAT_META = {
     "reel": ("🎬", "Reel"),
@@ -203,7 +208,7 @@ def render_post(post: dict, n: int, repo: str, sha: str, assets_dir: pathlib.Pat
         "",
         render_media(post, repo, sha, assets_dir),
         "",
-        render_caption(post.get("text", "")),
+        render_caption(apply_radio_footer_cta(post, post.get("text", ""))),
     ]
     hashtags = render_hashtags(post)
     if hashtags:
