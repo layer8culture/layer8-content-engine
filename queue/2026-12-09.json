@@ -1,0 +1,489 @@
+[
+  {
+    "id": "20261209-layer8culture-tiktok-1",
+    "account": "layer8culture",
+    "category": "AI Tool Experiments",
+    "platform": "tiktok",
+    "format": "reel",
+    "schedule_time": "2026-12-09T08:15:00-05:00",
+    "text": "Copilot connectors: stop carrying the context.\n\nGitHub's Dec. 3 update added 17 services to the connectors public preview. Trello cards or Cypress Cloud failures can become context for the work, not another copy-paste.\n\nOn Tech Thursday, we showed MCP connecting Copilot CLI to an image model for a batch of brand assets. Different tools. Same move: connect the task to the tool that can act.\n\nTry this week: connect a test Trello board and ask for a read-only summary of one card. Check it against the original before allowing changes. Workflows need access and boundaries, not longer prompts.\n\nFollow Layer8Culture if you're building with AI.",
+    "hashtags": [
+      "#Layer8Culture",
+      "#AI",
+      "#TechTok",
+      "#AgenticAI",
+      "#BuildWithAI"
+    ],
+    "hashtags_in_first_comment": true,
+    "radio_cta": false,
+    "viral_pillar": "ai-fluency",
+    "hook_score": 94,
+    "visual": {
+      "source": "library",
+      "aspect": "9:16",
+      "quality": "medium",
+      "typography_preset": "editorial_drop",
+      "headline": "COPILOT: LESS COPY-PASTE",
+      "viral_pillar": "ai-fluency",
+      "hook_score": 94,
+      "openai_prompt": "Create a cinematic Layer8Culture visual in a deep black environment with electric blue accent lighting, premium creator-tech atmosphere, late-night builder energy, documentary realism, human-centered AI themes, Black tech futurism, minimal composition, strong negative space, warm practical lighting, and high contrast. Vary the composition from post to post so the feed does not repeat - the SCENE SPECIFICS for THIS post decide the subject. Draw from a range of premium looks (do NOT default to the same person-at-a-desk shot every time), for example: a confident Black creator/host presenting direct-to-camera; a close detail of premium creator gear (mic, stream deck, dark walnut desk, the standalone 8 motif on a hoodie or mug); an over-the-shoulder build session; an abstract Afrofuturistic tech or data-visualization environment with glowing electric-blue nodes and grids; or an atmospheric branded studio space. Recurring brand cues when a scene fits: a blank neon sign panel on the wall (an unlit, lettering-free glowing panel - do NOT render any text or letters), the standalone 8 motif, a bookshelf washed in blue accent lighting. When a person appears they are a confident Black creator, engaged and intentional, never anonymous side profiles. The image should feel like a premium technology documentary and creative studio brand. COMPOSITION FOR TYPOGRAPHY: leave the LOWER-LEFT / lower third of the frame as clean, uncluttered negative space (a dark, simple area with no faces, fine detail, or busy elements there) so a branded headline can be composited over it. Add-on: AI fluency, physical orchestration metaphor, electric blue #0047FF against Deep Navy Glow #050A1A, no person. Scene: a low oblique close-up of three disconnected precision glass conduits hovering just above a matte black architectural plinth; a single white light packet hangs at the first gap, poised to cross into a branching pathway. The center of the image contains the entire mechanism; the upper-center overlay band is simple deep navy. This is a conceptual illustration of connected context, not a product screenshot. Vertical 9:16, shallow depth of field, no logos or interface labels. Avoid generic startup office, bright corporate lighting, cheap gamer RGB, cluttered composition, cartoon props, excessive sci-fi armor, robots, fake hologram overload, random neon colors, copyrighted franchise references, garbled screen text, random figurines, tripod-mounted monitors, makeshift setups, rendered text, signage lettering, and garbled typography.",
+      "reel": {
+        "mode": "sora",
+        "seconds": 12,
+        "sora_prompt": "Vertical 9:16, 12-second premium cinematic conceptual illustration, documentary material realism, electric blue and deep navy. 0-2s: an extreme close-up catches a white pulse stopping abruptly at a break between glass conduits; the interruption is immediate. 2-7s: orbit the matte black plinth as the conduits rotate into a single connected branching path and the pulse reaches three distinct endpoints. Make the physical connection legible, not a floating UI. 7-10s: settle on one open path with two other branches visibly closed, suggesting scoped access. 10-12s: hold the finished composition with a faint pulse for a readable tail. No people, no text, no letters, no numbers, no logos, no vendor interface. Keep upper-center calm and the top 12 percent and bottom 20 percent clear of essential details. Subtle original glass clicks and a low ambient pulse, no speech or copyrighted music. Readable words will be composited later.",
+        "overlay_beats": [
+          {
+            "text": "LESS COPY-PASTE",
+            "start": 0,
+            "end": 2
+          },
+          {
+            "text": "CONNECT CONTEXT",
+            "start": 2,
+            "end": 7
+          },
+          {
+            "text": "SCOPE THE TASK",
+            "start": 7,
+            "end": 10
+          }
+        ]
+      },
+      "library_hint": "default branded graphic"
+    }
+  },
+  {
+    "id": "20261209-layer8culture-tiktok-2",
+    "account": "layer8culture",
+    "category": "Build in Public",
+    "platform": "tiktok",
+    "format": "reel",
+    "schedule_time": "2026-12-09T11:40:00-05:00",
+    "text": "Copilot CLI made the images. We still rejected them.\n\nOn Tech Thursday, MCP helped generate a batch of Layer8Culture assets. The host looked at the results and said the quality wasn't where he wanted it.\n\nThe connection worked. The creative decision was still human.\n\nBefore your next batch, write three acceptance checks: brand palette, clear subject, room for the headline. Review one frame before generating ten.\n\nFollow @layer8culture for the build, including the rejected drafts.",
+    "hashtags": [
+      "#Layer8Culture",
+      "#BuildInPublic",
+      "#CreatorTech",
+      "#AI",
+      "#TechTok"
+    ],
+    "hashtags_in_first_comment": true,
+    "radio_cta": false,
+    "viral_pillar": "build-in-public",
+    "hook_score": 93,
+    "visual": {
+      "source": "library",
+      "aspect": "9:16",
+      "quality": "medium",
+      "typography_preset": "brand_title_card",
+      "headline": "WE REJECTED THE AI BATCH",
+      "viral_pillar": "build-in-public",
+      "hook_score": 93,
+      "openai_prompt": "Create a cinematic Layer8Culture visual in a deep black environment with electric blue accent lighting, premium creator-tech atmosphere, late-night builder energy, documentary realism, human-centered AI themes, Black tech futurism, minimal composition, strong negative space, warm practical lighting, and high contrast. Vary the composition from post to post so the feed does not repeat - the SCENE SPECIFICS for THIS post decide the subject. Draw from a range of premium looks (do NOT default to the same person-at-a-desk shot every time), for example: a confident Black creator/host presenting direct-to-camera; a close detail of premium creator gear (mic, stream deck, dark walnut desk, the standalone 8 motif on a hoodie or mug); an over-the-shoulder build session; an abstract Afrofuturistic tech or data-visualization environment with glowing electric-blue nodes and grids; or an atmospheric branded studio space. Recurring brand cues when a scene fits: a blank neon sign panel on the wall (an unlit, lettering-free glowing panel - do NOT render any text or letters), the standalone 8 motif, a bookshelf washed in blue accent lighting. When a person appears they are a confident Black creator, engaged and intentional, never anonymous side profiles. The image should feel like a premium technology documentary and creative studio brand. COMPOSITION FOR TYPOGRAPHY: leave the LOWER-LEFT / lower third of the frame as clean, uncluttered negative space (a dark, simple area with no faces, fine detail, or busy elements there) so a branded headline can be composited over it. Add-on: build-in-public editorial review, tactile creator materials, one electric blue edge light. Scene: overhead macro of a confident Black creator's hands inspecting three small photographic proof prints on a black review mat; the prints show visibly different abstract blue architectural studies, one washed out and two with competing subjects. A hand is caught sliding the unsuitable proofs aside, with an empty selection tray still waiting. No computer, no desk portrait, no approval stamp, no writing. Center the tactile action in the middle band and leave upper-center dark and simple for video typography. Documentary realism, vertical 9:16, warm practical light on skin, navy shadows. This is a visual metaphor for the transcript's review, not archival footage. Avoid generic startup office, bright corporate lighting, cheap gamer RGB, cluttered composition, cartoon props, excessive sci-fi armor, robots, fake hologram overload, random neon colors, copyrighted franchise references, garbled screen text, random figurines, tripod-mounted monitors, makeshift setups, rendered text, signage lettering, and garbled typography.",
+      "reel": {
+        "mode": "sora",
+        "seconds": 12,
+        "sora_prompt": "Vertical 9:16 tactile documentary-style conceptual reenactment, not actual Tech Thursday footage. Black review mat, electric blue edge lighting, warm skin tones, shallow depth of field. 0-2s: an overhead macro starts on a Black creator's hand stopping a fan of three mismatched abstract image proofs mid-slide. 2-7s: a slow lateral camera track follows the hand moving all three proofs away from an empty selection tray; pause on the deliberate decision rather than manufacturing a perfect replacement. 7-10s: the hand places a blank framing mask over the cleared review area, setting a composition standard before the next attempt. 10-12s: hold on the empty selection tray and mask. Quiet paper movement and an original restrained bass pulse. No screen, no text, no numbers, no logos, no speech. Keep the upper-center overlay band and lower third simple; keep key action clear of the top 12 percent and bottom 20 percent. All words added later.",
+        "overlay_beats": [
+          {
+            "text": "AI MADE THESE",
+            "start": 0,
+            "end": 2
+          },
+          {
+            "text": "WE SAID NO",
+            "start": 2,
+            "end": 7
+          },
+          {
+            "text": "DEFINE THE BAR",
+            "start": 7,
+            "end": 10
+          }
+        ]
+      },
+      "library_hint": "default branded graphic"
+    }
+  },
+  {
+    "id": "20261209-layer8culture-tiktok-3",
+    "account": "layer8culture",
+    "category": "Creator Systems",
+    "platform": "tiktok",
+    "format": "reel",
+    "schedule_time": "2026-12-09T14:10:00-05:00",
+    "text": "Black tech culture belongs in the brief, not the last edit.\n\nA usable AI image can still say nothing about the people making it.\n\nBefore generating, name one cultural anchor, one human detail, and one thing the frame must never resemble. For us: Black creative agency, intentional warmth, no generic startup office.\n\nSpecific direction is part of the system, not decoration after it runs.\n\nFollow Layer8Culture if you're building with intention.",
+    "hashtags": [
+      "#Layer8Culture",
+      "#Afrofuturism",
+      "#TechCulture",
+      "#CreatorTech",
+      "#BuildWithAI"
+    ],
+    "hashtags_in_first_comment": true,
+    "radio_cta": false,
+    "viral_pillar": "black-tech-culture",
+    "hook_score": 91,
+    "visual": {
+      "source": "library",
+      "aspect": "9:16",
+      "quality": "medium",
+      "typography_preset": "brand_title_card",
+      "headline": "CULTURE BELONGS IN THE BRIEF",
+      "viral_pillar": "black-tech-culture",
+      "hook_score": 91,
+      "openai_prompt": "Create a cinematic Layer8Culture visual in a deep black environment with electric blue accent lighting, premium creator-tech atmosphere, late-night builder energy, documentary realism, human-centered AI themes, Black tech futurism, minimal composition, strong negative space, warm practical lighting, and high contrast. Vary the composition from post to post so the feed does not repeat - the SCENE SPECIFICS for THIS post decide the subject. Draw from a range of premium looks (do NOT default to the same person-at-a-desk shot every time), for example: a confident Black creator/host presenting direct-to-camera; a close detail of premium creator gear (mic, stream deck, dark walnut desk, the standalone 8 motif on a hoodie or mug); an over-the-shoulder build session; an abstract Afrofuturistic tech or data-visualization environment with glowing electric-blue nodes and grids; or an atmospheric branded studio space. Recurring brand cues when a scene fits: a blank neon sign panel on the wall (an unlit, lettering-free glowing panel - do NOT render any text or letters), the standalone 8 motif, a bookshelf washed in blue accent lighting. When a person appears they are a confident Black creator, engaged and intentional, never anonymous side profiles. The image should feel like a premium technology documentary and creative studio brand. COMPOSITION FOR TYPOGRAPHY: leave the LOWER-LEFT / lower third of the frame as clean, uncluttered negative space (a dark, simple area with no faces, fine detail, or busy elements there) so a branded headline can be composited over it. Add-on: Black tech culture pillar, African-futurist architectural grandeur, restrained warm gold practical light against deep navy and electric blue. Scene: wide aerial perspective across a fictional African-futurist civic plaza at blue hour; sculpted earth-toned colonnades and precision stone latticework frame a striking contemporary cultural center. A small group of Black designers stands intentionally around a physical architectural model on a central plinth, seen clearly at a respectful middle distance. No screens, no flying cars, no office. The illuminated plaza is confined to the middle of the vertical frame; deep navy sky above and a shadowed foreground below provide clean video typography space. Make materials and human scale credible, not an actual named city or tribal-symbol collage. Avoid generic startup office, bright corporate lighting, cheap gamer RGB, cluttered composition, cartoon props, excessive sci-fi armor, robots, fake hologram overload, random neon colors, copyrighted franchise references, garbled screen text, random figurines, tripod-mounted monitors, makeshift setups, rendered text, signage lettering, and garbled typography.",
+      "reel": {
+        "mode": "sora",
+        "seconds": 12,
+        "sora_prompt": "Vertical 9:16 African-futurist architecture, documentary material realism, navy and electric blue with restrained warm gold practical lighting. 0-2s: a stone lattice fills the frame, then a quick controlled crane rise reveals a spectacular open civic plaza beyond it. 2-7s: the camera glides over sculpted colonnades toward Black designers gathered around an architectural model; pools of blue light connect the model's layout to the surrounding real buildings as an understated visual metaphor for culture informing design. 7-10s: finish on a wide, human-scaled view of the cultural center, with people visibly shaping the space rather than posing in it. 10-12s: hold the wide composition. Fictional city, no logos, no signage, no text, no letters, no symbolic stereotypes, no speech. Simple upper-center sky for the composited words, key details outside top 12 percent and bottom 20 percent. Original quiet city ambience and a restrained percussive texture, no copyrighted music.",
+        "overlay_beats": [
+          {
+            "text": "WHO'S IN IT?",
+            "start": 0,
+            "end": 2
+          },
+          {
+            "text": "CULTURE FIRST",
+            "start": 2,
+            "end": 7
+          },
+          {
+            "text": "WRITE THE BRIEF",
+            "start": 7,
+            "end": 10
+          }
+        ]
+      },
+      "library_hint": "default branded graphic"
+    }
+  },
+  {
+    "id": "20261209-layer8culture-tiktok-4",
+    "account": "layer8culture",
+    "category": "AI Fluency Education",
+    "platform": "tiktok",
+    "format": "reel",
+    "schedule_time": "2026-12-09T17:20:00-05:00",
+    "text": "AI image workflows need receipts, not just a downloads folder.\n\nKeep the prompt, model, and review note beside each selected asset. Otherwise, a good result becomes a file you cannot reliably learn from.\n\nTry a tiny record: input / model / what worked / what to change. You are building a repeatable decision, not a lucky image.\n\nFollow @layer8culture for practical AI fluency.",
+    "hashtags": [
+      "#Layer8Culture",
+      "#AIFluency",
+      "#GenerativeAI",
+      "#Workflow",
+      "#TechTok"
+    ],
+    "hashtags_in_first_comment": true,
+    "radio_cta": false,
+    "viral_pillar": "cinematic-coding",
+    "hook_score": 89,
+    "visual": {
+      "source": "library",
+      "aspect": "9:16",
+      "quality": "medium",
+      "typography_preset": "editorial_drop",
+      "headline": "KEEP THE RECIPE",
+      "viral_pillar": "cinematic-coding",
+      "hook_score": 89,
+      "openai_prompt": "Create a cinematic Layer8Culture visual in a deep black environment with electric blue accent lighting, premium creator-tech atmosphere, late-night builder energy, documentary realism, human-centered AI themes, Black tech futurism, minimal composition, strong negative space, warm practical lighting, and high contrast. Vary the composition from post to post so the feed does not repeat - the SCENE SPECIFICS for THIS post decide the subject. Draw from a range of premium looks (do NOT default to the same person-at-a-desk shot every time), for example: a confident Black creator/host presenting direct-to-camera; a close detail of premium creator gear (mic, stream deck, dark walnut desk, the standalone 8 motif on a hoodie or mug); an over-the-shoulder build session; an abstract Afrofuturistic tech or data-visualization environment with glowing electric-blue nodes and grids; or an atmospheric branded studio space. Recurring brand cues when a scene fits: a blank neon sign panel on the wall (an unlit, lettering-free glowing panel - do NOT render any text or letters), the standalone 8 motif, a bookshelf washed in blue accent lighting. When a person appears they are a confident Black creator, engaged and intentional, never anonymous side profiles. The image should feel like a premium technology documentary and creative studio brand. COMPOSITION FOR TYPOGRAPHY: leave the LOWER-LEFT / lower third of the frame as clean, uncluttered negative space (a dark, simple area with no faces, fine detail, or busy elements there) so a branded headline can be composited over it. Add-on: cinematic coding pillar, code-as-craft rendered through precision optical materials rather than readable code. Scene: extreme macro side view of a single luminous electric blue filament woven through four clear glass wafers arranged like a tiny physical archive; a small abstract blue photographic tile rests beside the final wafer. Sharp reflections and a thin plane of focus make the filament's continuity feel precious. No person, no workstation, no floating interface. Place the entire optical archive in the middle-right of a near-black vertical frame, upper-center and lower-left simple and empty. Documentary realism, tactile glass, restrained electric blue only. Avoid generic startup office, bright corporate lighting, cheap gamer RGB, cluttered composition, cartoon props, excessive sci-fi armor, robots, fake hologram overload, random neon colors, copyrighted franchise references, garbled screen text, random figurines, tripod-mounted monitors, makeshift setups, rendered text, signage lettering, and garbled typography.",
+      "reel": {
+        "mode": "sora",
+        "seconds": 12,
+        "sora_prompt": "Vertical 9:16 extreme macro optical sculpture, cinematic coding metaphor, deep black and navy with electric blue. 0-2s: an abstract photographic glass tile slips toward darkness and stops, visibly attached to a taut blue filament. 2-7s: a slow rack focus travels backward along that filament through four transparent archival wafers, revealing that the finished object retains a traceable path. No words or code on any surface. 7-10s: gently pull back until the complete tiny archive and its output are visible together, crisp against black. 10-12s: hold a quiet glint across the glass. No people, no screen, no holograms, no text, no logos, no speech. Upper-center and lower third remain calm; top 12 percent and bottom 20 percent contain no essential action. Original soft glass resonance and restrained ambient sound, no copyrighted music.",
+        "overlay_beats": [
+          {
+            "text": "NICE OUTPUT.",
+            "start": 0,
+            "end": 2
+          },
+          {
+            "text": "LOST THE INPUT?",
+            "start": 2,
+            "end": 7
+          },
+          {
+            "text": "KEEP THE RECIPE",
+            "start": 7,
+            "end": 10
+          }
+        ]
+      },
+      "library_hint": "default branded graphic"
+    }
+  },
+  {
+    "id": "20261209-layer8culture-tiktok-5",
+    "account": "layer8culture",
+    "category": "AI Fluency Education",
+    "platform": "tiktok",
+    "format": "reel",
+    "schedule_time": "2026-12-09T20:35:00-05:00",
+    "text": "AI automation starts smaller than a job title.\n\nNear the end of Tech Thursday, the conversation turned to tasks inside a role: morning roundups, correspondence, the everyday work.\n\nYour first build does not need to be an entire agent team. Pick one recurring task. Name its input, expected output, and who checks it. Test it once before you schedule it.\n\nThat is a real move from using AI to operating a workflow.\n\nFollow Layer8Culture if you're building with AI.",
+    "hashtags": [
+      "#Layer8Culture",
+      "#AI",
+      "#Automation",
+      "#BuildInPublic",
+      "#AIFluency"
+    ],
+    "hashtags_in_first_comment": true,
+    "radio_cta": false,
+    "viral_pillar": "transformation",
+    "hook_score": 92,
+    "visual": {
+      "source": "library",
+      "aspect": "9:16",
+      "quality": "medium",
+      "typography_preset": "brand_title_card",
+      "headline": "AUTOMATE ONE TASK FIRST",
+      "viral_pillar": "transformation",
+      "hook_score": 92,
+      "openai_prompt": "Create a cinematic Layer8Culture visual in a deep black environment with electric blue accent lighting, premium creator-tech atmosphere, late-night builder energy, documentary realism, human-centered AI themes, Black tech futurism, minimal composition, strong negative space, warm practical lighting, and high contrast. Vary the composition from post to post so the feed does not repeat - the SCENE SPECIFICS for THIS post decide the subject. Draw from a range of premium looks (do NOT default to the same person-at-a-desk shot every time), for example: a confident Black creator/host presenting direct-to-camera; a close detail of premium creator gear (mic, stream deck, dark walnut desk, the standalone 8 motif on a hoodie or mug); an over-the-shoulder build session; an abstract Afrofuturistic tech or data-visualization environment with glowing electric-blue nodes and grids; or an atmospheric branded studio space. Recurring brand cues when a scene fits: a blank neon sign panel on the wall (an unlit, lettering-free glowing panel - do NOT render any text or letters), the standalone 8 motif, a bookshelf washed in blue accent lighting. When a person appears they are a confident Black creator, engaged and intentional, never anonymous side profiles. The image should feel like a premium technology documentary and creative studio brand. COMPOSITION FOR TYPOGRAPHY: leave the LOWER-LEFT / lower third of the frame as clean, uncluttered negative space (a dark, simple area with no faces, fine detail, or busy elements there) so a branded headline can be composited over it. Add-on: transformation pillar, grounded architectural threshold, change expressed through one deliberate action. Scene: a confident Black woman creator stands in three-quarter frontal view at a dark corridor junction holding a small closed walnut case, facing one narrow doorway lit electric blue while several unlit doorways recede behind her. She is purposeful, not lost or overwhelmed. Frame her at middle-right with full human detail and visible face; no desk, no phone, no screens. One clean band of light crosses the floor at her feet. Deep navy upper wall and dark lower-left provide typography space, vertical 9:16. This is a metaphor for selecting one bounded task, not a personal transformation testimonial. Avoid generic startup office, bright corporate lighting, cheap gamer RGB, cluttered composition, cartoon props, excessive sci-fi armor, robots, fake hologram overload, random neon colors, copyrighted franchise references, garbled screen text, random figurines, tripod-mounted monitors, makeshift setups, rendered text, signage lettering, and garbled typography.",
+      "reel": {
+        "mode": "sora",
+        "seconds": 12,
+        "sora_prompt": "Vertical 9:16 documentary-real cinematic transformation, confident Black woman creator with a small closed walnut case, dark architectural corridor, deep navy and electric blue. 0-2s: a crisp low-angle shot catches her foot stopping at a blue threshold while several dark branching corridors fall away behind her. 2-7s: track sideways into a three-quarter frontal view as she chooses the single lit doorway and carries the case through, leaving other doors closed; one precise action, no montage. 7-10s: reveal a small illuminated work surface beyond the doorway where she sets the closed case down, turning an unbounded environment into one contained task. 10-12s: hold on her calm, intentional expression and the case. No computer, no text, no signage, no logos, no speech, no magical interface. Keep upper-center plain and essentials out of the top 12 percent and bottom 20 percent. Original footsteps, a quiet latch sound, restrained ambient bed, no copyrighted music.",
+        "overlay_beats": [
+          {
+            "text": "A WHOLE JOB?",
+            "start": 0,
+            "end": 2
+          },
+          {
+            "text": "ONE TASK FIRST",
+            "start": 2,
+            "end": 7
+          },
+          {
+            "text": "TEST THEN SCALE",
+            "start": 7,
+            "end": 10
+          }
+        ]
+      },
+      "library_hint": "default branded graphic"
+    }
+  },
+  {
+    "id": "20261209-layer8culture-instagram-1",
+    "account": "layer8culture",
+    "category": "AI Tool Experiments",
+    "platform": "instagram",
+    "format": "reel",
+    "schedule_time": "2026-12-09T09:05:00-05:00",
+    "text": "Copilot connectors make the copy-paste step worth questioning.\n\nGitHub added 17 services to its connectors public preview on Dec. 3, including Trello and Cypress. These GitHub-verified MCP servers let Copilot work with context from connected services, subject to access and policy.\n\nThe builder value: less moving information between windows, more working on the actual task.\n\nWe showed the same underlying pattern on Tech Thursday at 28:13-29:24: MCP connecting Copilot CLI to an image model to generate a batch of Layer8Culture assets. That was our existing setup, not a demo of these new connectors.\n\nTry one test Trello card this week. Ask for a read-only summary, then compare it with the original. Scope access before expanding the workflow.\n\nThe signal is practical: AI becomes more useful when a request can reach the right tools.\n\nFollow @layer8culture if you're building with AI.",
+    "hashtags": [
+      "#Layer8Culture",
+      "#AIBuilders",
+      "#AIFluency",
+      "#BuildWithAI",
+      "#AItools",
+      "#AIagents",
+      "#AgenticAI",
+      "#Workflow",
+      "#AInews"
+    ],
+    "hashtags_in_first_comment": true,
+    "radio_cta": false,
+    "visual": {
+      "source": "reuse",
+      "of": "20261209-layer8culture-tiktok-1",
+      "aspect": "9:16"
+    }
+  },
+  {
+    "id": "20261209-layer8culture-youtube-1",
+    "account": "layer8culture",
+    "category": "AI Tool Experiments",
+    "platform": "youtube",
+    "format": "reel",
+    "schedule_time": "2026-12-09T12:15:00-05:00",
+    "youtube_title": "Copilot Connectors: Less Copy-Paste, Better-Scoped AI Workflows #Shorts",
+    "text": "Copilot connectors added 17 services in public preview on Dec. 3, bringing tools such as Trello into agent workflows.\nTry a read-only summary of one test card; compare it with the source. Our Tech Thursday MCP image batch shows the underlying pattern, not these new connectors: connect a real task to a tool, then review the result.\nFollow Layer8Culture if you're building with AI.",
+    "hashtags": [
+      "#Shorts",
+      "#Layer8Culture",
+      "#AI",
+      "#AgenticAI",
+      "#Workflow"
+    ],
+    "radio_cta": false,
+    "visual": {
+      "source": "reuse",
+      "of": "20261209-layer8culture-tiktok-1",
+      "aspect": "9:16"
+    }
+  },
+  {
+    "id": "20261209-layer8culture-instagram-2",
+    "account": "layer8culture",
+    "category": "Build in Public",
+    "platform": "instagram",
+    "format": "reel",
+    "schedule_time": "2026-12-09T18:35:00-05:00",
+    "text": "Copilot CLI finished the batch. That did not make it brand-ready.\n\nOn the latest Tech Thursday, we walked through an MCP-connected image workflow. At 28:43-29:24, the host described generating a batch, inspecting it, and finding that the quality still missed what he wanted.\n\nThat is a useful result to show in public.\n\nAutomation can connect the steps. It cannot decide what Layer8Culture should feel like on our behalf.\n\nA practical review gate for your next AI image batch:\nPalette fits the brand.\nOne subject leads the frame.\nThe headline has room to breathe.\n\nCheck one frame before you pay for ten more. Keep approval separate from generation.\n\nFollow @layer8culture for the decisions behind the build.",
+    "hashtags": [
+      "#Layer8Culture",
+      "#TechThursday",
+      "#BuildInPublic",
+      "#LearnInPublic",
+      "#CreatorTech",
+      "#GenerativeAI",
+      "#TechCreators",
+      "#ContentCreation",
+      "#Workflow"
+    ],
+    "hashtags_in_first_comment": true,
+    "radio_cta": false,
+    "visual": {
+      "source": "reuse",
+      "of": "20261209-layer8culture-tiktok-2",
+      "aspect": "9:16"
+    }
+  },
+  {
+    "id": "20261209-layer8culture-youtube-2",
+    "account": "layer8culture",
+    "category": "Build in Public",
+    "platform": "youtube",
+    "format": "reel",
+    "schedule_time": "2026-12-09T19:20:00-05:00",
+    "youtube_title": "Copilot CLI Generated the Images. Human Review Rejected Them. #Shorts",
+    "text": "Copilot CLI and MCP connected our AI image workflow, but the batch still missed the creative standard on Tech Thursday.\nTry a palette, subject, and headline-space check on one frame before generating the full batch. A completed run is not creative approval.\nFollow Layer8Culture for the build, not just the finished frame.",
+    "hashtags": [
+      "#Shorts",
+      "#Layer8Culture",
+      "#BuildInPublic",
+      "#GenerativeAI",
+      "#CreatorTech"
+    ],
+    "radio_cta": false,
+    "visual": {
+      "source": "reuse",
+      "of": "20261209-layer8culture-tiktok-2",
+      "aspect": "9:16"
+    }
+  },
+  {
+    "id": "20261209-layer8culture-instagram-3",
+    "account": "layer8culture",
+    "category": "AI Tool Experiments",
+    "platform": "instagram",
+    "format": "carousel",
+    "schedule_time": "2026-12-09T12:40:00-05:00",
+    "text": "Copilot connectors: a 1-card test before you connect the whole workflow.\n\nWHAT CHANGED\nGitHub's Dec. 3 announcement added 17 services to the connectors public preview, including Trello, Azure DevOps, and Cypress. These are GitHub-verified MCP servers, not a promise of unrestricted access.\n\nWHAT THEY DO\nThey let Copilot work with connected service context. Trello exposes boards and cards; Cypress exposes Cloud test results and failures. Availability still depends on permissions, organization policy, and service setup.\n\nWHY BUILDERS SHOULD CARE\nThe useful shift is from carrying context between tabs to giving a bounded task access to the right source.\n\nOUR PROOF POINT\nAt 28:13-29:24 in the latest Tech Thursday, the host showed MCP connecting Copilot CLI to an image model for a batch of Layer8Culture assets, then described rejecting results that missed the quality bar. It was an existing MCP setup, not one of these newly announced connectors. Connected does not mean approved.\n\nTRY THIS WEEK\nUse a test Trello board with no sensitive data. Connect it through Copilot's customization controls, subject to your admin's policy. Ask: \"Summarize this one card's objective and checklist. Do not edit anything.\" Compare the answer with the card. Only then consider a separately reviewed write action.\n\nTHE SIGNAL\nAI workflow design is becoming a question of source access, task scope, and human judgment, not just prompt length.\n\nSource: GitHub Changelog, Dec. 3, 2026:\nhttps://github.blog/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/\n\nSave this for your first connector test.",
+    "hashtags": [
+      "#Layer8Culture",
+      "#AIBuilders",
+      "#AIFluency",
+      "#CreatorTech",
+      "#AItools",
+      "#Automation",
+      "#AIagents",
+      "#AgenticAI",
+      "#Workflow",
+      "#AInews"
+    ],
+    "hashtags_in_first_comment": true,
+    "radio_cta": false,
+    "visual": {
+      "source": "library",
+      "aspect": "1:1",
+      "quality": "high",
+      "typography_preset": "editorial_drop",
+      "slides": [
+        {
+          "role": "cover",
+          "headline": "COPILOT CONNECTORS: TEST ONE CARD",
+          "subtext": "A smaller first move. A clearer result.",
+          "accent": "ONE",
+          "kicker": "AI TOOL DROP",
+          "footer": "SWIPE FOR THE TEST",
+          "openai_prompt": "Create a cinematic Layer8Culture visual in a deep black environment with electric blue accent lighting, premium creator-tech atmosphere, late-night builder energy, documentary realism, human-centered AI themes, Black tech futurism, minimal composition, strong negative space, warm practical lighting, and high contrast. Vary the composition from post to post so the feed does not repeat - the SCENE SPECIFICS for THIS post decide the subject. Draw from a range of premium looks (do NOT default to the same person-at-a-desk shot every time), for example: a confident Black creator/host presenting direct-to-camera; a close detail of premium creator gear (mic, stream deck, dark walnut desk, the standalone 8 motif on a hoodie or mug); an over-the-shoulder build session; an abstract Afrofuturistic tech or data-visualization environment with glowing electric-blue nodes and grids; or an atmospheric branded studio space. Recurring brand cues when a scene fits: a blank neon sign panel on the wall (an unlit, lettering-free glowing panel - do NOT render any text or letters), the standalone 8 motif, a bookshelf washed in blue accent lighting. When a person appears they are a confident Black creator, engaged and intentional, never anonymous side profiles. The image should feel like a premium technology documentary and creative studio brand. COMPOSITION FOR TYPOGRAPHY: leave the LOWER-LEFT / lower third of the frame as clean, uncluttered negative space (a dark, simple area with no faces, fine detail, or busy elements there) so a branded headline can be composited over it. Add-on: Editorial Drop product-news cover, Electric Blue #0047FF only as accent, square 1:1. Scene: a striking single blank translucent task card held upright by a black metal clip, isolated above a vast matte-black board; a narrow electric blue light bridge reaches precisely this card while a distant cluster of other cards stays dark. Hero lighting, sharp material detail, assertive diagonal composition in the upper-right, large lower-left dark area. Conceptual illustration, not a screenshot or real Trello interface; no glyphs on the cards. Avoid generic startup office, bright corporate lighting, cheap gamer RGB, cluttered composition, cartoon props, excessive sci-fi armor, robots, fake hologram overload, random neon colors, copyrighted franchise references, garbled screen text, random figurines, tripod-mounted monitors, makeshift setups, rendered text, signage lettering, and garbled typography."
+        },
+        {
+          "role": "value",
+          "headline": "17 MORE SERVICES IN PREVIEW",
+          "subtext": "Trello, Azure DevOps, Cypress, and more.",
+          "accent": "PREVIEW",
+          "kicker": "01 / WHAT CHANGED",
+          "openai_prompt": "Create a cinematic Layer8Culture visual in a deep black environment with electric blue accent lighting, premium creator-tech atmosphere, late-night builder energy, documentary realism, human-centered AI themes, Black tech futurism, minimal composition, strong negative space, warm practical lighting, and high contrast. Vary the composition from post to post so the feed does not repeat - the SCENE SPECIFICS for THIS post decide the subject. Draw from a range of premium looks (do NOT default to the same person-at-a-desk shot every time), for example: a confident Black creator/host presenting direct-to-camera; a close detail of premium creator gear (mic, stream deck, dark walnut desk, the standalone 8 motif on a hoodie or mug); an over-the-shoulder build session; an abstract Afrofuturistic tech or data-visualization environment with glowing electric-blue nodes and grids; or an atmospheric branded studio space. Recurring brand cues when a scene fits: a blank neon sign panel on the wall (an unlit, lettering-free glowing panel - do NOT render any text or letters), the standalone 8 motif, a bookshelf washed in blue accent lighting. When a person appears they are a confident Black creator, engaged and intentional, never anonymous side profiles. The image should feel like a premium technology documentary and creative studio brand. COMPOSITION FOR TYPOGRAPHY: leave the LOWER-LEFT / lower third of the frame as clean, uncluttered negative space (a dark, simple area with no faces, fine detail, or busy elements there) so a branded headline can be composited over it. Add-on: Editorial Drop announcement context, restrained blue-black product still life, square 1:1. Scene: a close three-quarter view of a precision-machined black connector panel with several distinct physical socket shapes, one newly uncovered by a sliding dust cover; a single blue indicator line gives depth. Show credible hardware as an access metaphor, not any actual product or brand device. Upper-right subject, strong shadowed lower third, subtle warm reflection on brushed metal. No letters, symbols, numbers, or glowing interface. Avoid generic startup office, bright corporate lighting, cheap gamer RGB, cluttered composition, cartoon props, excessive sci-fi armor, robots, fake hologram overload, random neon colors, copyrighted franchise references, garbled screen text, random figurines, tripod-mounted monitors, makeshift setups, rendered text, signage lettering, and garbled typography."
+        },
+        {
+          "role": "value",
+          "headline": "BRING THE SOURCE INTO THE TASK",
+          "subtext": "Read a card. Inspect a test failure.",
+          "accent": "SOURCE",
+          "kicker": "02 / WHAT IT DOES",
+          "openai_prompt": "Create a cinematic Layer8Culture visual in a deep black environment with electric blue accent lighting, premium creator-tech atmosphere, late-night builder energy, documentary realism, human-centered AI themes, Black tech futurism, minimal composition, strong negative space, warm practical lighting, and high contrast. Vary the composition from post to post so the feed does not repeat - the SCENE SPECIFICS for THIS post decide the subject. Draw from a range of premium looks (do NOT default to the same person-at-a-desk shot every time), for example: a confident Black creator/host presenting direct-to-camera; a close detail of premium creator gear (mic, stream deck, dark walnut desk, the standalone 8 motif on a hoodie or mug); an over-the-shoulder build session; an abstract Afrofuturistic tech or data-visualization environment with glowing electric-blue nodes and grids; or an atmospheric branded studio space. Recurring brand cues when a scene fits: a blank neon sign panel on the wall (an unlit, lettering-free glowing panel - do NOT render any text or letters), the standalone 8 motif, a bookshelf washed in blue accent lighting. When a person appears they are a confident Black creator, engaged and intentional, never anonymous side profiles. The image should feel like a premium technology documentary and creative studio brand. COMPOSITION FOR TYPOGRAPHY: leave the LOWER-LEFT / lower third of the frame as clean, uncluttered negative space (a dark, simple area with no faces, fine detail, or busy elements there) so a branded headline can be composited over it. Add-on: Editorial Drop capability explanation, physical source-to-task metaphor, square 1:1. Scene: side-on macro of a luminous white fiber entering a dark optical prism, revealing a single precise blue cross-section inside the glass; a small dark receptacle waits immediately beyond it. Tactile scientific glass and restrained reflections convey inspection rather than magical automation. Keep the arrangement horizontal in the upper-middle, clean black lower-left. No card, connector panel, screen, text, chart, or logo. Avoid generic startup office, bright corporate lighting, cheap gamer RGB, cluttered composition, cartoon props, excessive sci-fi armor, robots, fake hologram overload, random neon colors, copyrighted franchise references, garbled screen text, random figurines, tripod-mounted monitors, makeshift setups, rendered text, signage lettering, and garbled typography."
+        },
+        {
+          "role": "value",
+          "headline": "FEWER HANDOFFS. SAME ACCOUNTABILITY.",
+          "subtext": "Our MCP image batch still needed judgment.",
+          "accent": "ACCOUNTABILITY",
+          "kicker": "03 / THE BUILDER VALUE",
+          "openai_prompt": "Create a cinematic Layer8Culture visual in a deep black environment with electric blue accent lighting, premium creator-tech atmosphere, late-night builder energy, documentary realism, human-centered AI themes, Black tech futurism, minimal composition, strong negative space, warm practical lighting, and high contrast. Vary the composition from post to post so the feed does not repeat - the SCENE SPECIFICS for THIS post decide the subject. Draw from a range of premium looks (do NOT default to the same person-at-a-desk shot every time), for example: a confident Black creator/host presenting direct-to-camera; a close detail of premium creator gear (mic, stream deck, dark walnut desk, the standalone 8 motif on a hoodie or mug); an over-the-shoulder build session; an abstract Afrofuturistic tech or data-visualization environment with glowing electric-blue nodes and grids; or an atmospheric branded studio space. Recurring brand cues when a scene fits: a blank neon sign panel on the wall (an unlit, lettering-free glowing panel - do NOT render any text or letters), the standalone 8 motif, a bookshelf washed in blue accent lighting. When a person appears they are a confident Black creator, engaged and intentional, never anonymous side profiles. The image should feel like a premium technology documentary and creative studio brand. COMPOSITION FOR TYPOGRAPHY: leave the LOWER-LEFT / lower third of the frame as clean, uncluttered negative space (a dark, simple area with no faces, fine detail, or busy elements there) so a branded headline can be composited over it. Add-on: livestream studio, microphone, laptop, coding dashboard, creator speaking live, professional broadcast setup, blue-black cinematic lighting, real build session. Scene: square 1:1 conceptual editorial reenactment of a confident Black host standing beside a large tilted display of abstract image thumbnails, one palm raised thoughtfully as he evaluates the batch; no readable UI or actual show screenshot. A professional microphone remains secondary at the far right. Frame his engaged face and gesture in the upper-right, with soft walnut practical warmth and a deep-black lower-left for typography. Not a seated desk portrait, not a claim that the newly announced connectors were used in the show. Avoid generic startup office, bright corporate lighting, cheap gamer RGB, cluttered composition, cartoon props, excessive sci-fi armor, robots, fake hologram overload, random neon colors, copyrighted franchise references, garbled screen text, random figurines, tripod-mounted monitors, makeshift setups, rendered text, signage lettering, and garbled typography."
+        },
+        {
+          "role": "value",
+          "headline": "ONE TEST CARD. NO EDITS.",
+          "subtext": "Connect. Summarize. Compare with the original.",
+          "accent": "ONE",
+          "kicker": "04 / TRY THIS WEEK",
+          "footer": "TEST DATA ONLY / RESPECT ADMIN POLICY",
+          "openai_prompt": "Create a cinematic Layer8Culture visual in a deep black environment with electric blue accent lighting, premium creator-tech atmosphere, late-night builder energy, documentary realism, human-centered AI themes, Black tech futurism, minimal composition, strong negative space, warm practical lighting, and high contrast. Vary the composition from post to post so the feed does not repeat - the SCENE SPECIFICS for THIS post decide the subject. Draw from a range of premium looks (do NOT default to the same person-at-a-desk shot every time), for example: a confident Black creator/host presenting direct-to-camera; a close detail of premium creator gear (mic, stream deck, dark walnut desk, the standalone 8 motif on a hoodie or mug); an over-the-shoulder build session; an abstract Afrofuturistic tech or data-visualization environment with glowing electric-blue nodes and grids; or an atmospheric branded studio space. Recurring brand cues when a scene fits: a blank neon sign panel on the wall (an unlit, lettering-free glowing panel - do NOT render any text or letters), the standalone 8 motif, a bookshelf washed in blue accent lighting. When a person appears they are a confident Black creator, engaged and intentional, never anonymous side profiles. The image should feel like a premium technology documentary and creative studio brand. COMPOSITION FOR TYPOGRAPHY: leave the LOWER-LEFT / lower third of the frame as clean, uncluttered negative space (a dark, simple area with no faces, fine detail, or busy elements there) so a branded headline can be composited over it. Add-on: Editorial Drop practical test instruction, documentary tabletop experiment, square 1:1. Scene: an angled overhead view of two small matching blue architectural maquettes placed on separate black pads under a narrow inspection light; a Black creator's hand holds a clear comparison lens between them without touching either object. Suggest comparing a source with a summary, not authorizing changes. Distinct from the proof-print reel: three-dimensional objects, lens, oblique angle, no photographs or cards. Upper-right arrangement and uninterrupted dark lower-left. No writing or vendor UI. Avoid generic startup office, bright corporate lighting, cheap gamer RGB, cluttered composition, cartoon props, excessive sci-fi armor, robots, fake hologram overload, random neon colors, copyrighted franchise references, garbled screen text, random figurines, tripod-mounted monitors, makeshift setups, rendered text, signage lettering, and garbled typography."
+        },
+        {
+          "role": "value",
+          "headline": "ACCESS. SCOPE. JUDGMENT.",
+          "subtext": "A connected tool is not an approval.",
+          "accent": "JUDGMENT",
+          "kicker": "05 / THE BIGGER SIGNAL",
+          "openai_prompt": "Create a cinematic Layer8Culture visual in a deep black environment with electric blue accent lighting, premium creator-tech atmosphere, late-night builder energy, documentary realism, human-centered AI themes, Black tech futurism, minimal composition, strong negative space, warm practical lighting, and high contrast. Vary the composition from post to post so the feed does not repeat - the SCENE SPECIFICS for THIS post decide the subject. Draw from a range of premium looks (do NOT default to the same person-at-a-desk shot every time), for example: a confident Black creator/host presenting direct-to-camera; a close detail of premium creator gear (mic, stream deck, dark walnut desk, the standalone 8 motif on a hoodie or mug); an over-the-shoulder build session; an abstract Afrofuturistic tech or data-visualization environment with glowing electric-blue nodes and grids; or an atmospheric branded studio space. Recurring brand cues when a scene fits: a blank neon sign panel on the wall (an unlit, lettering-free glowing panel - do NOT render any text or letters), the standalone 8 motif, a bookshelf washed in blue accent lighting. When a person appears they are a confident Black creator, engaged and intentional, never anonymous side profiles. The image should feel like a premium technology documentary and creative studio brand. COMPOSITION FOR TYPOGRAPHY: leave the LOWER-LEFT / lower third of the frame as clean, uncluttered negative space (a dark, simple area with no faces, fine detail, or busy elements there) so a branded headline can be composited over it. Add-on: Editorial Drop workflow principle, precision mechanical still life, square 1:1. Scene: low raking view along a narrow brushed-black track passing through three differently shaped physical apertures, with the final aperture closed and a blue light stopping cleanly before it. Each aperture is a small grounded object, not a giant sci-fi portal. A faint warm reflection on the final manual latch suggests a human decision remains. Compose a strong receding diagonal across the upper half, empty dark lower-left. No human figure, no corridor, no circuitry diagram, no text or icons. Avoid generic startup office, bright corporate lighting, cheap gamer RGB, cluttered composition, cartoon props, excessive sci-fi armor, robots, fake hologram overload, random neon colors, copyrighted franchise references, garbled screen text, random figurines, tripod-mounted monitors, makeshift setups, rendered text, signage lettering, and garbled typography."
+        },
+        {
+          "role": "cta",
+          "headline": "SAVE YOUR FIRST CONNECTOR TEST",
+          "subtext": "One source. One task. One human check.",
+          "accent": "SAVE",
+          "kicker": "YOUR AI STACK",
+          "openai_prompt": "Create a cinematic Layer8Culture visual in a deep black environment with electric blue accent lighting, premium creator-tech atmosphere, late-night builder energy, documentary realism, human-centered AI themes, Black tech futurism, minimal composition, strong negative space, warm practical lighting, and high contrast. Vary the composition from post to post so the feed does not repeat - the SCENE SPECIFICS for THIS post decide the subject. Draw from a range of premium looks (do NOT default to the same person-at-a-desk shot every time), for example: a confident Black creator/host presenting direct-to-camera; a close detail of premium creator gear (mic, stream deck, dark walnut desk, the standalone 8 motif on a hoodie or mug); an over-the-shoulder build session; an abstract Afrofuturistic tech or data-visualization environment with glowing electric-blue nodes and grids; or an atmospheric branded studio space. Recurring brand cues when a scene fits: a blank neon sign panel on the wall (an unlit, lettering-free glowing panel - do NOT render any text or letters), the standalone 8 motif, a bookshelf washed in blue accent lighting. When a person appears they are a confident Black creator, engaged and intentional, never anonymous side profiles. The image should feel like a premium technology documentary and creative studio brand. COMPOSITION FOR TYPOGRAPHY: leave the LOWER-LEFT / lower third of the frame as clean, uncluttered negative space (a dark, simple area with no faces, fine detail, or busy elements there) so a branded headline can be composited over it. Add-on: Editorial Drop clean closing frame, tactile saved-reference metaphor, square 1:1. Scene: a single unmarked black field notebook closed around a narrow Electric Blue fabric bookmark, resting on a floating walnut shelf in an otherwise dark alcove. A small pool of practical light reveals premium paper edges and the bookmark, with the object high and right and most of the square held as uncluttered black negative space. No other props, no screen, no generated typography, no notebook branding, no card or optical apparatus. Avoid generic startup office, bright corporate lighting, cheap gamer RGB, cluttered composition, cartoon props, excessive sci-fi armor, robots, fake hologram overload, random neon colors, copyrighted franchise references, garbled screen text, random figurines, tripod-mounted monitors, makeshift setups, rendered text, signage lettering, and garbled typography."
+        }
+      ],
+      "library_hint": "default branded graphic"
+    }
+  },
+  {
+    "id": "20261209-layer8culture-instagram-4",
+    "account": "layer8culture",
+    "category": "Community Questions",
+    "platform": "instagram",
+    "format": "story",
+    "schedule_time": "2026-12-09T19:45:00-05:00",
+    "text": "AI image batches: what sends yours back for another pass?\n\nOn Tech Thursday, the MCP connection worked. The images still missed the host's quality bar.\n\nAfter today's connector test carousel, here is the human part: what would you reject first?\n\nReply PALETTE or COMPOSITION.",
+    "hashtags": [
+      "#Layer8Culture",
+      "#TechThursday",
+      "#AICommunity",
+      "#CreatorTech",
+      "#BuildInPublic",
+      "#GenerativeAI",
+      "#TechCreators",
+      "#ContentCreation"
+    ],
+    "hashtags_in_first_comment": true,
+    "radio_cta": false,
+    "visual": {
+      "source": "library",
+      "aspect": "9:16",
+      "quality": "medium",
+      "typography_preset": "brand_title_card",
+      "headline": "WHAT FAILS YOUR REVIEW?",
+      "subtext": "Reply: PALETTE or COMPOSITION",
+      "accent": "REVIEW",
+      "openai_prompt": "Create a cinematic Layer8Culture visual in a deep black environment with electric blue accent lighting, premium creator-tech atmosphere, late-night builder energy, documentary realism, human-centered AI themes, Black tech futurism, minimal composition, strong negative space, warm practical lighting, and high contrast. Vary the composition from post to post so the feed does not repeat - the SCENE SPECIFICS for THIS post decide the subject. Draw from a range of premium looks (do NOT default to the same person-at-a-desk shot every time), for example: a confident Black creator/host presenting direct-to-camera; a close detail of premium creator gear (mic, stream deck, dark walnut desk, the standalone 8 motif on a hoodie or mug); an over-the-shoulder build session; an abstract Afrofuturistic tech or data-visualization environment with glowing electric-blue nodes and grids; or an atmospheric branded studio space. Recurring brand cues when a scene fits: a blank neon sign panel on the wall (an unlit, lettering-free glowing panel - do NOT render any text or letters), the standalone 8 motif, a bookshelf washed in blue accent lighting. When a person appears they are a confident Black creator, engaged and intentional, never anonymous side profiles. The image should feel like a premium technology documentary and creative studio brand. COMPOSITION FOR TYPOGRAPHY: leave the LOWER-LEFT / lower third of the frame as clean, uncluttered negative space (a dark, simple area with no faces, fine detail, or busy elements there) so a branded headline can be composited over it. Add-on: brand title-card community story, simple two-choice visual, vertical 9:16. Scene: a museum-like wall installation in the upper half of the frame, with two distinct unmarked studies separated by generous space: one small set of deep navy, white, and electric blue material swatches mounted vertically; one empty black photographic composition frame with an intentionally offset blue sphere inside it. No print contact sheet, no hands, no host, no interface. A single warm wall wash provides material depth. Leave the entire lower third and a broad center gap dark and calm for the composited question and reply prompt; no need to render a poll sticker. Avoid generic startup office, bright corporate lighting, cheap gamer RGB, cluttered composition, cartoon props, excessive sci-fi armor, robots, fake hologram overload, random neon colors, copyrighted franchise references, garbled screen text, random figurines, tripod-mounted monitors, makeshift setups, rendered text, signage lettering, and garbled typography.",
+      "library_hint": "default branded graphic"
+    }
+  }
+]
