@@ -1,0 +1,594 @@
+[
+  {
+    "id": "20261224-layer8culture-instagram-1",
+    "account": "layer8culture",
+    "category": "AI Tool Experiments",
+    "platform": "instagram",
+    "format": "carousel",
+    "schedule_time": "2026-12-24T09:00:00-05:00",
+    "text": "Claude Opus 5.6 and Sonnet 5.6 are built for different jobs.\n\nAnthropic\u2019s new models bring stronger coding, analysis, design, and spatial understanding. Opus is aimed at harder, longer work; Sonnet brings stronger everyday work. The release matters when you put the capability inside a workflow.\n\nOn Tech Thursday, we showed GitHub Copilot CLI using MCP to connect a brief to an image model and create a batch of Layer8 visuals. The model was one part. The repeatable handoff\u2014and a human reviewing the result\u2014made it a system.\n\nTry one bounded task this week: give an AI tool a clear brief, a reference, and a checklist for what \u201cdone\u201d means. Review the output before you ship it.\n\nSave this for your next AI workflow test.",
+    "hashtags": [
+      "#Layer8Culture",
+      "#TechThursday",
+      "#AIFluency",
+      "#BuildWithAI",
+      "#CreatorTech",
+      "#AItools",
+      "#ArtificialIntelligence",
+      "#Claude",
+      "#Anthropic",
+      "#Workflow",
+      "#BuildInPublic"
+    ],
+    "hashtags_in_first_comment": true,
+    "visual": {
+      "source": "library",
+      "aspect": "1:1",
+      "quality": "high",
+      "typography_preset": "editorial_drop",
+      "slides": [
+        {
+          "openai_prompt": "Create a cinematic Layer8Culture visual in a deep black environment with electric blue accent lighting, premium creator-tech atmosphere, documentary realism, human-centered AI themes, minimal composition, strong negative space, warm practical lighting, and high contrast. Scene: a striking architectural model made from a translucent blueprint unfolding into a precise three-dimensional structure above a dark stone plinth, electric-blue edges and a single warm highlight, no people, no readable markings, editorial product-drop framing. Keep the lower-left and lower third uncluttered for composited typography. Avoid generic startup office, bright corporate lighting, cheap gamer RGB, cluttered composition, cartoon props, excessive sci-fi armor, robots, fake hologram overload, random neon colors, copyrighted references, garbled screen text, rendered text, signage lettering, and garbled typography.",
+          "headline": "CLAUDE 5.6, TWO BUILD MODES",
+          "subtext": "Match the model to the work",
+          "accent": "CLAUDE",
+          "role": "cover",
+          "kicker": "AI TOOL DROP",
+          "accent_words": [
+            "CLAUDE"
+          ],
+          "footer": "SWIPE FOR THE BUILDER MOVE"
+        },
+        {
+          "openai_prompt": "Create a cinematic Layer8Culture visual in a deep black environment with electric blue accent lighting, premium creator-tech atmosphere, documentary realism, human-centered AI themes, minimal composition, strong negative space, warm practical lighting, and high contrast. Scene: two distinct sculptural forms on a black gallery floor, one a massive intricate blue-lit structure and the other a clean compact white-blue instrument, separate pools of light imply different task scales without labels or text. Keep the lower-left and lower third uncluttered for composited typography. Avoid generic startup office, bright corporate lighting, cheap gamer RGB, cluttered composition, cartoon props, robots, fake hologram overload, random neon colors, copyrighted references, readable markings, rendered text, and garbled typography.",
+          "headline": "WHAT SHIPPED",
+          "subtext": "Opus 5.6 and Sonnet 5.6",
+          "role": "value",
+          "kicker": "01 / THE RELEASE",
+          "accent_words": [
+            "SHIPPED"
+          ],
+          "footer": "ANTHROPIC \u00b7 DEC 21"
+        },
+        {
+          "openai_prompt": "Create a cinematic Layer8Culture visual in a deep black environment with electric blue accent lighting, premium creator-tech atmosphere, documentary realism, human-centered AI themes, minimal composition, strong negative space, warm practical lighting, and high contrast. Scene: close, raking view across a physical 3D object assembled from fine luminous wireframe contours, a small inspection lens catches the depth and geometry, a dark navy background with restrained blue glow, no UI and no text. Keep the lower-left and lower third uncluttered for composited typography. Avoid generic startup office, bright corporate lighting, cheap gamer RGB, cluttered composition, cartoon props, robots, fake hologram overload, random neon colors, copyrighted references, readable markings, rendered text, and garbled typography.",
+          "headline": "IT SEES THE SHAPE",
+          "subtext": "Better work with visuals and space",
+          "role": "value",
+          "kicker": "02 / THE CAPABILITY",
+          "accent_words": [
+            "SHAPE"
+          ],
+          "footer": "FROM CHARTS TO 3D"
+        },
+        {
+          "openai_prompt": "Create a cinematic Layer8Culture visual in a deep black environment with electric blue accent lighting, premium creator-tech atmosphere, documentary realism, human-centered AI themes, minimal composition, strong negative space, warm practical lighting, and high contrast. Scene: a sprawling software monorepo represented as a quiet architectural archive of dark glass panels and thin blue paths, one illuminated route continues through a complex maze toward a clear destination, precise and grounded rather than holographic. Keep the lower-left and lower third uncluttered for composited typography. Avoid generic startup office, bright corporate lighting, cheap gamer RGB, cluttered composition, cartoon props, robots, fake hologram overload, random neon colors, copyrighted references, readable code, rendered text, and garbled typography.",
+          "headline": "WHY BUILDERS CARE",
+          "subtext": "Hard work needs deeper checking",
+          "role": "value",
+          "kicker": "03 / THE VALUE",
+          "accent_words": [
+            "BUILDERS"
+          ],
+          "footer": "JUDGMENT STILL MATTERS"
+        },
+        {
+          "openai_prompt": "Create a cinematic Layer8Culture visual in a deep black environment with electric blue accent lighting, premium creator-tech atmosphere, documentary realism, human-centered AI themes, minimal composition, strong negative space, warm practical lighting, and high contrast. Scene: overhead view of a creator's hands placing a simple paper interface sketch beside a laptop and a small physical checklist, a narrow blue light connects the sketch to a clean prototype glowing on screen, no legible text on either surface. Keep the lower-left and lower third uncluttered for composited typography. Avoid generic startup office, bright corporate lighting, cheap gamer RGB, cluttered composition, cartoon props, robots, fake hologram overload, random neon colors, copyrighted references, readable screen text, rendered text, and garbled typography.",
+          "headline": "TRY ONE TASK",
+          "subtext": "Brief, reference, done-check",
+          "role": "value",
+          "kicker": "04 / THIS WEEK",
+          "accent_words": [
+            "TASK"
+          ],
+          "footer": "KEEP THE SCOPE SMALL"
+        },
+        {
+          "openai_prompt": "Create a cinematic Layer8Culture visual in a deep black environment with electric blue accent lighting, premium creator-tech atmosphere, documentary realism, human-centered AI themes, minimal composition, strong negative space, warm practical lighting, and high contrast. Scene: an abstract but tangible creative pipeline: one paper brief passes through a discreet cable-like path into a camera-facing image panel and emerges as a neat row of distinct visual proofs, a human hand pauses to inspect the last frame, no screens with readable text. Keep the lower-left and lower third uncluttered for composited typography. Avoid generic startup office, bright corporate lighting, cheap gamer RGB, cluttered composition, cartoon props, robots, fake hologram overload, random neon colors, copyrighted references, readable markings, rendered text, and garbled typography.",
+          "headline": "THE SIGNAL",
+          "subtext": "Models join workflows, people decide",
+          "role": "value",
+          "kicker": "05 / THE BIGGER SHIFT",
+          "accent_words": [
+            "SIGNAL"
+          ],
+          "footer": "A HUMAN REVIEWS THE WORK"
+        },
+        {
+          "openai_prompt": "Create a cinematic Layer8Culture visual in a deep black environment with electric blue accent lighting, premium creator-tech atmosphere, documentary realism, human-centered AI themes, minimal composition, strong negative space, warm practical lighting, and high contrast. Scene: a single elegant 3D wireframe object rests complete on a dark studio plinth while one blue light traces its edge, quiet, resolved editorial composition with ample clean dark space for a closing title. Avoid generic startup office, bright corporate lighting, cheap gamer RGB, cluttered composition, cartoon props, robots, fake hologram overload, random neon colors, copyrighted references, readable markings, rendered text, and garbled typography.",
+          "headline": "SAVE THIS FOR YOUR AI STACK",
+          "subtext": "Test the task, not the headline",
+          "role": "cta",
+          "kicker": "LAYER8CULTURE",
+          "accent_words": [
+            "SAVE"
+          ],
+          "footer": "BUILD WITH INTENTION"
+        }
+      ],
+      "library_hint": "default branded graphic"
+    }
+  },
+  {
+    "id": "20261224-layer8culture-tiktok-1",
+    "account": "layer8culture",
+    "category": "AI Tool Experiments",
+    "platform": "tiktok",
+    "format": "reel",
+    "schedule_time": "2026-12-24T08:15:00-05:00",
+    "text": "Claude Opus 5.6 and Sonnet 5.6 just shipped.\n\nOpus is for harder, longer work. Sonnet is built for everyday tasks. Pick the model for the job, then check what it made.\n\nFollow Layer8Culture if you're building with AI.",
+    "hashtags": [
+      "#Layer8Culture",
+      "#AItools",
+      "#Claude",
+      "#AIFluency",
+      "#TechTok"
+    ],
+    "hashtags_in_first_comment": true,
+    "viral_pillar": "ai-fluency",
+    "hook_score": 95,
+    "visual": {
+      "source": "library",
+      "aspect": "9:16",
+      "quality": "medium",
+      "typography_preset": "editorial_drop",
+      "headline": "Claude Opus 5.6 just shipped",
+      "openai_prompt": "Create a cinematic Layer8Culture visual in a deep black environment with electric blue accent lighting, premium creator-tech atmosphere, documentary realism, human-centered AI themes, Black tech futurism, minimal composition, strong negative space, warm practical lighting, and high contrast. Scene: a dense, delicate wireframe blueprint floats above a black plinth and rapidly resolves into a detailed three-dimensional structure; a hard blue spotlight reveals its spatial depth, with a warm glint along one edge. No people, no readable writing, no logos. Vertical 9:16, keep the upper third calm and the lower third clean for burned-in typography. Avoid generic startup office, cheap gamer RGB, cluttered composition, robots, fake hologram overload, random neon colors, copyrighted references, garbled screen text, rendered text, signage lettering, and garbled typography.",
+      "reel": {
+        "mode": "sora",
+        "sora_prompt": "Cinematic vertical 9:16. First beat, 0-2 seconds: a bare wireframe blueprint hangs in absolute darkness, a single electric-blue pulse ignites its edge. Transformation, 2-7 seconds: camera makes a fast, elegant quarter-orbit as the outline folds into a richly detailed three-dimensional structure, surfaces resolve one by one and depth becomes unmistakable. Resolve, 7-10 seconds: the finished object holds steady on a black plinth while a narrow light sweeps across its geometry. Deep navy, electric blue, one warm highlight, tactile documentary realism, restrained ambient hum, no text, no logos, no readable markings.",
+        "seconds": 8,
+        "overlay_beats": [
+          {
+            "text": "CLAUDE 5.6",
+            "start": 0,
+            "end": 2
+          },
+          {
+            "text": "SEES THE SHAPE",
+            "start": 2,
+            "end": 7
+          },
+          {
+            "text": "TEST ONE TASK",
+            "start": 7,
+            "end": 10
+          }
+        ]
+      },
+      "library_hint": "default branded graphic"
+    }
+  },
+  {
+    "id": "20261224-layer8culture-tiktok-2",
+    "account": "layer8culture",
+    "category": "Build in Public",
+    "platform": "tiktok",
+    "format": "reel",
+    "schedule_time": "2026-12-24T11:15:00-05:00",
+    "text": "A full website came together in under an hour on Tech Thursday.\n\nThen the work kept moving: another build, another fix, another problem worth solving. The first version is a starting point, not the finish line.\n\nFollow @layer8culture if you're building with AI.",
+    "hashtags": [
+      "#Layer8Culture",
+      "#BuildInPublic",
+      "#AIbuilders",
+      "#DevCommunity",
+      "#TechTok"
+    ],
+    "hashtags_in_first_comment": true,
+    "viral_pillar": "build-in-public",
+    "hook_score": 92,
+    "visual": {
+      "source": "library",
+      "aspect": "9:16",
+      "quality": "medium",
+      "typography_preset": "brand_title_card",
+      "headline": "A website built in under an hour",
+      "openai_prompt": "Create a cinematic Layer8Culture visual in a deep black environment with electric blue accent lighting, premium creator-tech atmosphere, late-night builder energy, documentary realism, human-centered AI themes, minimal composition, strong negative space, warm practical lighting, and high contrast. Scene: an extreme close-up of a real terminal window reflected in a dark glass surface; a clean website layout assembles in the reflection as thin blue lines connect separate panels, a hand enters frame to adjust one component. No readable code or interface text, no posed desk portrait. Vertical 9:16; calm upper band and clear lower third for typography. Avoid generic startup office, cheap gamer RGB, cluttered composition, robots, fake hologram overload, random neon colors, copyrighted references, garbled screen text, rendered text, and signage lettering.",
+      "reel": {
+        "mode": "sora",
+        "sora_prompt": "Cinematic vertical 9:16. First beat, 0-2 seconds: a blank browser-like rectangle floats as a reflection in black glass; a cursor blinks once, then the first electric-blue line snaps into place. Transformation, 2-7 seconds: the camera tracks sideways while modular panels of a site assemble rapidly from lines and blocks, then one section breaks and a hand makes a precise repair. Resolve, 7-10 seconds: the repaired page steadies, the camera pulls back to reveal the whole site as a single luminous window. Documentary build-session feel, deep navy and electric blue, subtle keyboard clicks, no readable text or logos.",
+        "seconds": 8,
+        "overlay_beats": [
+          {
+            "text": "A WEBSITE",
+            "start": 0,
+            "end": 2
+          },
+          {
+            "text": "UNDER ONE HOUR",
+            "start": 2,
+            "end": 7
+          },
+          {
+            "text": "FIX THE APP",
+            "start": 7,
+            "end": 10
+          }
+        ]
+      },
+      "library_hint": "default branded graphic"
+    }
+  },
+  {
+    "id": "20261224-layer8culture-tiktok-3",
+    "account": "layer8culture",
+    "category": "AI Fluency Education",
+    "platform": "tiktok",
+    "format": "reel",
+    "schedule_time": "2026-12-24T14:15:00-05:00",
+    "text": "Culture is not the layer after technology. It shapes what gets built.\n\nThe eighth layer is human: the stories, taste, and context that make a tool matter to somebody.\n\nFollow Layer8Culture if you're building with AI.",
+    "hashtags": [
+      "#Layer8Culture",
+      "#Afrofuturism",
+      "#TechCulture",
+      "#AIFluency",
+      "#TechTok"
+    ],
+    "hashtags_in_first_comment": true,
+    "viral_pillar": "black-tech-culture",
+    "hook_score": 89,
+    "visual": {
+      "source": "library",
+      "aspect": "9:16",
+      "quality": "medium",
+      "typography_preset": "brand_title_card",
+      "headline": "The eighth layer is human",
+      "openai_prompt": "Create a cinematic Layer8Culture visual in a deep black environment with electric blue accent lighting, premium creator-tech atmosphere, Black tech futurism, documentary realism, human-centered AI themes, minimal composition, strong negative space, warm practical lighting, and high contrast. Scene: a vast Afrofuturist city at golden hour, monumental elegant architecture shaped around a freestanding number-eight-inspired sculpture with no letters or signage, tiny human silhouettes crossing a broad plaza, blue light threading through the buildings and warm gold on stone. Vertical 9:16, upper band kept simple, lower third clean. Avoid dystopian chaos, generic sci-fi, cheap gamer RGB, clutter, excessive holograms, random neon, copyrighted references, text, signage lettering, and garbled typography.",
+      "reel": {
+        "mode": "sora",
+        "sora_prompt": "Cinematic vertical 9:16. First beat, 0-2 seconds: low angle on a monumental curved stone form in an Afrofuturist city plaza as the first warm sunrise hits its edge. Transformation, 2-7 seconds: camera cranes upward and arcs around the structure; electric-blue light flows through the city avenues and reveals people moving together below, architecture opening toward the horizon. Resolve, 7-10 seconds: the city glows with warm gold and deep blue, the monumental curve frames the rising sun. Grand but grounded, culturally intentional, subtle wind and city ambience, no text, no logos.",
+        "seconds": 8,
+        "overlay_beats": [
+          {
+            "text": "CULTURE BUILDS",
+            "start": 0,
+            "end": 2
+          },
+          {
+            "text": "THE NEXT LAYER",
+            "start": 2,
+            "end": 7
+          },
+          {
+            "text": "IS HUMAN",
+            "start": 7,
+            "end": 10
+          }
+        ]
+      },
+      "library_hint": "default branded graphic"
+    }
+  },
+  {
+    "id": "20261224-layer8culture-tiktok-4",
+    "account": "layer8culture",
+    "category": "Creator Systems",
+    "platform": "tiktok",
+    "format": "reel",
+    "schedule_time": "2026-12-24T16:15:00-05:00",
+    "text": "One prompt is not a content workflow.\n\nOn Tech Thursday, we connected GitHub Copilot CLI to an image model through MCP, then used it to create a batch of Layer8 visuals. A brief went in. A human checked what came back.\n\nFollow @layer8culture for the build.",
+    "hashtags": [
+      "#Layer8Culture",
+      "#CreatorTech",
+      "#BuildInPublic",
+      "#Automation",
+      "#AIagents"
+    ],
+    "hashtags_in_first_comment": true,
+    "viral_pillar": "cinematic-coding",
+    "hook_score": 94,
+    "visual": {
+      "source": "library",
+      "aspect": "9:16",
+      "quality": "medium",
+      "typography_preset": "editorial_drop",
+      "headline": "One prompt is not a workflow",
+      "openai_prompt": "Create a cinematic Layer8Culture visual in a deep black environment with electric blue accent lighting, premium creator-tech atmosphere, late-night builder energy, documentary realism, minimal composition, strong negative space, and high contrast. Scene: extreme macro of a dark terminal keyboard, one bright cursor-like blue light travels through a row of glassy nodes and branches into a precise grid of distinct image frames; a human fingertip pauses above the final frame as if reviewing it. No readable code, no person at a desk, no text. Vertical 9:16, upper band calm and lower third clean for typography. Avoid generic startup office, cheap gamer RGB, clutter, robots, fake hologram overload, random neon, copyrighted references, readable screens, rendered text, signage lettering, and garbled typography.",
+      "reel": {
+        "mode": "sora",
+        "sora_prompt": "Cinematic vertical 9:16, extreme macro. First beat, 0-2 seconds: a single blue cursor-like point blinks on a black glass surface, then a thin light line shoots forward. Transformation, 2-7 seconds: camera races alongside the line as it connects several precise nodes; each node opens into a different visual frame, forming a clean batch in sequence. Resolve, 7-10 seconds: a human fingertip stops above the last frame, the whole chain dims except the reviewed image. Electric blue and deep navy, tactile reflections, soft mechanical pulse, no text, no readable screens, no logos.",
+        "seconds": 8,
+        "overlay_beats": [
+          {
+            "text": "ONE PROMPT",
+            "start": 0,
+            "end": 2
+          },
+          {
+            "text": "NEEDS A SYSTEM",
+            "start": 2,
+            "end": 7
+          },
+          {
+            "text": "SHIP THE LOOP",
+            "start": 7,
+            "end": 10
+          }
+        ]
+      },
+      "library_hint": "default branded graphic"
+    }
+  },
+  {
+    "id": "20261224-layer8culture-tiktok-5",
+    "account": "layer8culture",
+    "category": "Build in Public",
+    "platform": "tiktok",
+    "format": "reel",
+    "schedule_time": "2026-12-24T19:15:00-05:00",
+    "text": "A kid's story can become the first frame of a game.\n\nOn Tech Thursday, the host shared the storyboards and consistent visual world he is building with his son. The point is not to hand creativity away. It is to give an idea room to grow.\n\nFollow Layer8Culture if you're building with AI.",
+    "hashtags": [
+      "#Layer8Culture",
+      "#BuildInPublic",
+      "#CreativeAI",
+      "#FutureBuilders",
+      "#TechTok"
+    ],
+    "hashtags_in_first_comment": true,
+    "viral_pillar": "transformation",
+    "hook_score": 91,
+    "visual": {
+      "source": "library",
+      "aspect": "9:16",
+      "quality": "medium",
+      "typography_preset": "brand_title_card",
+      "headline": "A story becomes a game world",
+      "openai_prompt": "Create a cinematic Layer8Culture visual in a deep black environment with electric blue accent lighting, premium creator-tech atmosphere, human-centered AI themes, documentary realism, minimal composition, strong negative space, warm practical lighting, and high contrast. Scene: overhead view of two sets of hands, one adult and one child, arranging hand-drawn game storyboards on a warm walnut table; a blue-lit illustrated world seems to rise from the paper edges into a miniature landscape, warm gold and navy, no visible faces and no legible writing. Vertical 9:16, keep the upper band calm and lower third clean for typography. Avoid generic office, toy clutter, cheap gamer RGB, random neon, copyrighted characters, readable text, rendered lettering, and garbled typography.",
+      "reel": {
+        "mode": "sora",
+        "sora_prompt": "Cinematic vertical 9:16, intimate overhead-to-world transition. First beat, 0-2 seconds: two pairs of hands slide a rough hand-drawn storyboard card into a pool of warm light on a walnut table. Transformation, 2-7 seconds: camera descends as the flat sketch lifts into a small, richly textured game-world landscape; a path, trees, and a distant blue-lit city form from the paper, while both hands guide the unfolding frame. Resolve, 7-10 seconds: the first scene holds like a world ready to explore, warm gold meeting deep navy and electric blue. Gentle paper sounds, no text, no logos, no readable drawings.",
+        "seconds": 8,
+        "overlay_beats": [
+          {
+            "text": "HE HAD A STORY",
+            "start": 0,
+            "end": 2
+          },
+          {
+            "text": "AI MADE IT REAL",
+            "start": 2,
+            "end": 7
+          },
+          {
+            "text": "BUILD TOGETHER",
+            "start": 7,
+            "end": 10
+          }
+        ]
+      },
+      "library_hint": "default branded graphic"
+    }
+  },
+  {
+    "id": "20261224-layer8culture-instagram-2",
+    "account": "layer8culture",
+    "category": "Build in Public",
+    "platform": "instagram",
+    "format": "carousel",
+    "schedule_time": "2026-12-24T15:00:00-05:00",
+    "text": "A game can start with one story and a few rough sketches.\n\nOn Tech Thursday, the host shared the game world he is shaping with his son: storyboards, a developing narrative, and visual assets that stay consistent. It is a build in progress\u2014not a finished game.\n\nA useful first path: let the young creator lead the idea, sketch a few scenes, establish the visual world, then build one small scene to explore together.\n\nSave this for your next co-build.",
+    "hashtags": [
+      "#Layer8Culture",
+      "#TechThursday",
+      "#BuildInPublic",
+      "#CreativeAI",
+      "#FutureBuilders",
+      "#CreatorTech",
+      "#AICommunity",
+      "#LearnInPublic",
+      "#DigitalCulture"
+    ],
+    "hashtags_in_first_comment": true,
+    "visual": {
+      "source": "library",
+      "aspect": "1:1",
+      "quality": "medium",
+      "typography_preset": "brand_title_card",
+      "slides": [
+        {
+          "openai_prompt": "Create a cinematic Layer8Culture visual in a deep black environment with electric blue accent lighting, premium creator-tech atmosphere, human-centered AI themes, documentary realism, minimal composition, strong negative space, warm practical lighting, and high contrast. Scene: a single open storybook on a dark walnut table, a small luminous game-world horizon emerging from its blank pages, an adult and child seen only as soft hand silhouettes at the edges, intimate and imaginative. No visible text on pages. Keep the lower-left uncluttered for composited typography. Avoid generic office, toy clutter, cheap gamer RGB, excessive holograms, random neon, copyrighted characters, readable writing, rendered text, and garbled typography.",
+          "headline": "A GAME STARTS WITH A STORY",
+          "subtext": "A co-build path for young creators",
+          "accent": "STORY",
+          "role": "cover",
+          "kicker": "BUILD IN PUBLIC",
+          "accent_words": [
+            "STORY"
+          ],
+          "footer": "SWIPE TO BUILD THE FIRST SCENE"
+        },
+        {
+          "openai_prompt": "Create a cinematic Layer8Culture visual in a deep black environment with electric blue accent lighting, premium creator-tech atmosphere, documentary realism, warm practical lighting, and high contrast. Scene: close view of a child's hands choosing between a few blank picture cards on a dark wooden table while an adult listens nearby, the chosen card catches warm gold light; no faces, no writing, calm human-centered framing. Keep the lower-left uncluttered for composited typography. Avoid generic office, toy clutter, cheap gamer RGB, random neon, copyrighted characters, readable text, rendered text, and garbled typography.",
+          "headline": "LET THEM LEAD",
+          "subtext": "Start with their idea",
+          "role": "value",
+          "kicker": "01 / THE PREMISE",
+          "accent_words": [
+            "LEAD"
+          ],
+          "footer": "CURIOSITY FIRST"
+        },
+        {
+          "openai_prompt": "Create a cinematic Layer8Culture visual in a deep black environment with electric blue accent lighting, premium creator-tech atmosphere, documentary realism, warm practical lighting, and high contrast. Scene: overhead view of loose hand-drawn storyboard panels arranged in a simple sequence across dark paper, one panel picked up and moved by a child's hand, electric-blue edge light on the paper, no legible writing and no finished digital interface. Keep the lower-left uncluttered for composited typography. Avoid generic office, clutter, cheap gamer RGB, random neon, copyrighted characters, readable text, rendered text, and garbled typography.",
+          "headline": "SKETCH THREE MOMENTS",
+          "subtext": "Beginning, turn, discovery",
+          "role": "value",
+          "kicker": "02 / THE STORYBOARD",
+          "accent_words": [
+            "THREE"
+          ],
+          "footer": "MAKE THE IDEA VISIBLE"
+        },
+        {
+          "openai_prompt": "Create a cinematic Layer8Culture visual in a deep black environment with electric blue accent lighting, premium creator-tech atmosphere, documentary realism, human-centered AI themes, warm practical lighting, and high contrast. Scene: three small sculptural pieces from one imagined game world\u2014a carved tree, a tiny stone arch, and a miniature blue river\u2014arranged together on a black plinth with consistent lighting and materials, tactile macro photography, no text. Keep the lower-left uncluttered for composited typography. Avoid generic office, toy clutter, random neon, copyrighted characters, rendered text, and garbled typography.",
+          "headline": "LOCK THE WORLD",
+          "subtext": "Keep details consistent",
+          "role": "value",
+          "kicker": "03 / THE VISUALS",
+          "accent_words": [
+            "WORLD"
+          ],
+          "footer": "REFERENCE BEFORE GENERATING"
+        },
+        {
+          "openai_prompt": "Create a cinematic Layer8Culture visual in a deep black environment with electric blue accent lighting, premium creator-tech atmosphere, documentary realism, warm practical lighting, and high contrast. Scene: one small playable-looking environment viewed from a low camera angle, a single path leading toward a gate, simple enough to finish in a weekend, a precise blue glow at the gate and no characters or readable interface. Keep the lower-left uncluttered for composited typography. Avoid generic office, massive fantasy clutter, cheap gamer RGB, random neon, copyrighted designs, text, rendered lettering, and garbled typography.",
+          "headline": "BUILD ONE SCENE",
+          "subtext": "Make the first slice small",
+          "role": "value",
+          "kicker": "04 / THE FIRST BUILD",
+          "accent_words": [
+            "ONE"
+          ],
+          "footer": "SCOPE IT TO SHIP"
+        },
+        {
+          "openai_prompt": "Create a cinematic Layer8Culture visual in a deep black environment with electric blue accent lighting, premium creator-tech atmosphere, documentary realism, human-centered AI themes, warm practical lighting, and high contrast. Scene: a child's hand points toward one confusing fork in a tiny paper game map while an adult hand makes a thoughtful mark beside it, collaborative testing at a walnut table, soft electric-blue light tracing the path, no faces or words. Keep the lower-left uncluttered for composited typography. Avoid generic office, toy clutter, cheap gamer RGB, random neon, copyrighted characters, readable text, rendered text, and garbled typography.",
+          "headline": "PLAYTEST TOGETHER",
+          "subtext": "Notice what feels unclear",
+          "role": "value",
+          "kicker": "05 / THE FEEDBACK",
+          "accent_words": [
+            "TOGETHER"
+          ],
+          "footer": "LISTEN, THEN ITERATE"
+        },
+        {
+          "openai_prompt": "Create a cinematic Layer8Culture visual in a deep black environment with electric blue accent lighting, premium creator-tech atmosphere, documentary realism, human-centered AI themes, minimal composition, strong negative space, warm practical lighting, and high contrast. Scene: a finished miniature paper game-world scene under one focused pool of light, a blank open notebook beside it, quiet editorial closing composition that suggests a beginning rather than a finished product. Keep ample clean dark space for composited typography. Avoid generic office, toy clutter, cheap gamer RGB, random neon, copyrighted characters, readable writing, rendered text, and garbled typography.",
+          "headline": "SAVE THIS FOR YOUR NEXT CO-BUILD",
+          "subtext": "One story. One scene. Start there.",
+          "role": "cta",
+          "kicker": "LAYER8CULTURE",
+          "accent_words": [
+            "SAVE"
+          ],
+          "footer": "BUILD THE FIRST VERSION"
+        }
+      ],
+      "library_hint": "default branded graphic"
+    }
+  },
+  {
+    "id": "20261224-layer8culture-instagram-3",
+    "account": "layer8culture",
+    "category": "Community Questions",
+    "platform": "instagram",
+    "format": "story",
+    "schedule_time": "2026-12-24T12:15:00-05:00",
+    "text": "When you test an AI tool, what do you want to learn first?\n\nOne impressive result\u2014or whether it can repeat the work?\n\nReply with your pick.",
+    "hashtags": [
+      "#Layer8Culture",
+      "#AIFluency",
+      "#BuildWithAI",
+      "#TechThursday",
+      "#AICommunity"
+    ],
+    "hashtags_in_first_comment": true,
+    "visual": {
+      "source": "library",
+      "aspect": "9:16",
+      "quality": "medium",
+      "typography_preset": "brand_title_card",
+      "headline": "ONE-OFF OR REPEATABLE?",
+      "subtext": "How do you test an AI tool?",
+      "accent": "REPEATABLE",
+      "openai_prompt": "Create a cinematic Layer8Culture visual in a deep black environment with electric blue accent lighting, premium creator-tech atmosphere, human-centered AI themes, documentary realism, minimal composition, strong negative space, warm practical lighting, and high contrast. Scene: two clean glass pathways diverge from one small blue-lit starting point; one ends at a single bright frame, the other forms a calm repeating loop of frames, abstract and legible without any marks or text. Vertical 9:16, leave a clear area for a poll sticker and keep lower-left clean for headline. Avoid generic startup office, bright corporate lighting, cheap gamer RGB, clutter, robots, fake hologram overload, random neon, copyrighted references, readable text, rendered text, and garbled typography.",
+      "library_hint": "default branded graphic"
+    }
+  },
+  {
+    "id": "20261224-layer8culture-instagram-4",
+    "account": "layer8culture",
+    "category": "AI Tool Experiments",
+    "platform": "instagram",
+    "format": "reel",
+    "schedule_time": "2026-12-24T17:45:00-05:00",
+    "text": "Claude Opus 5.6 brings stronger spatial understanding to real creative work.\n\nThe useful question is not which model sounds smartest. It is which one can take your task from brief to something you can inspect.\n\nFollow @layer8culture for the build.",
+    "hashtags": [
+      "#Layer8Culture",
+      "#Claude",
+      "#Anthropic",
+      "#AItools",
+      "#AIFluency",
+      "#BuildWithAI",
+      "#CreatorTech",
+      "#ArtificialIntelligence",
+      "#TechCreators"
+    ],
+    "hashtags_in_first_comment": true,
+    "visual": {
+      "source": "reuse",
+      "of": "20261224-layer8culture-tiktok-1",
+      "aspect": "9:16"
+    }
+  },
+  {
+    "id": "20261224-layer8culture-instagram-5",
+    "account": "layer8culture",
+    "category": "Creator Systems",
+    "platform": "instagram",
+    "format": "reel",
+    "schedule_time": "2026-12-24T20:15:00-05:00",
+    "text": "A prompt becomes a workflow when the handoffs repeat.\n\nOn Tech Thursday, we used MCP in GitHub Copilot CLI to connect an image model to a brief and create a batch of Layer8 visuals. The system did the repeatable work. A person still reviewed the output.\n\nFollow Layer8Culture for the build.",
+    "hashtags": [
+      "#Layer8Culture",
+      "#TechThursday",
+      "#BuildInPublic",
+      "#CreatorTech",
+      "#Automation",
+      "#AIagents",
+      "#Workflow",
+      "#LearnInPublic",
+      "#AICommunity"
+    ],
+    "hashtags_in_first_comment": true,
+    "visual": {
+      "source": "reuse",
+      "of": "20261224-layer8culture-tiktok-4",
+      "aspect": "9:16"
+    }
+  },
+  {
+    "id": "20261224-layer8culture-youtube-1",
+    "account": "layer8culture",
+    "category": "AI Tool Experiments",
+    "platform": "youtube",
+    "format": "reel",
+    "schedule_time": "2026-12-24T18:30:00-05:00",
+    "youtube_title": "Claude Opus 5.6: What Builders Can Make With It #Shorts",
+    "text": "Claude Opus 5.6 and Sonnet 5.6 bring stronger coding, design, and spatial understanding. Match the model to the task, then inspect the output.\n\nFollow Layer8Culture if you're building with AI.",
+    "hashtags": [
+      "#Shorts",
+      "#Layer8Culture",
+      "#Claude",
+      "#AItools",
+      "#BuildWithAI"
+    ],
+    "visual": {
+      "source": "reuse",
+      "of": "20261224-layer8culture-tiktok-1",
+      "aspect": "9:16"
+    }
+  },
+  {
+    "id": "20261224-layer8culture-youtube-2",
+    "account": "layer8culture",
+    "category": "Creator Systems",
+    "platform": "youtube",
+    "format": "reel",
+    "schedule_time": "2026-12-24T21:00:00-05:00",
+    "youtube_title": "One Prompt Is Not a Workflow: CLI + MCP Build #Shorts",
+    "text": "On Tech Thursday, GitHub Copilot CLI used MCP to connect an image model to a brief and create a batch of Layer8 visuals. A human reviewed the results.\n\nFollow Layer8Culture if you're building with AI.",
+    "hashtags": [
+      "#Shorts",
+      "#Layer8Culture",
+      "#BuildInPublic",
+      "#Automation",
+      "#AIagents"
+    ],
+    "visual": {
+      "source": "reuse",
+      "of": "20261224-layer8culture-tiktok-4",
+      "aspect": "9:16"
+    }
+  }
+]
